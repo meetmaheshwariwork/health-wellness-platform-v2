@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Health & Wellness Advisor</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <div class='container'>
+    <h1>Health & Wellness Advisor</h1>
+    <div class='card'>
+      <form id='healthForm'>
+        <input type='text' id='name' placeholder='Name' required>
+        <input type='number' id='age' placeholder='Age' required>
+        <select id='gender'>
+          <option value='male'>Male</option>
+          <option value='female'>Female</option>
+        </select>
+        <input type='number' id='height' placeholder='Height (cm)' required>
+        <input type='number' id='weight' placeholder='Weight (kg)' required>
+        <button type='submit'>Get Advice</button>
+      </form>
+    </div>
+    <div id='result' class='result'></div>
+  </div>
+  <script src='main.js'></script>
+</body>
+</html>
